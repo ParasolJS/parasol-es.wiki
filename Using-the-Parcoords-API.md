@@ -20,7 +20,7 @@ Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.
 <b> For additional information on these methods, check out the API references listed at the Parcoords libraries above! </b>
 
 ## Examples
-To alter all charts simultaneously, simply chain the Parcoords API to a Parasol object:
+To alter <u>all charts</u> simultaneously, simply chain the Parcoords API to a Parasol object:
 ```javascript
 Parasol.alpha(0.2)  // alter transparency
     .reorderable()  // make axes dynamically reorderable
@@ -29,7 +29,7 @@ Parasol.alpha(0.2)  // alter transparency
     .brushedColor('#fc5a50')  // color when brushed
     .render();  // render plot
 ```
-You can also access each chart of a Parasol object individually using <b>charts</b>. For instance:
+You can also access each chart of a Parasol object <u>individually</u> using <b>charts</b>. For instance:
 ```javascript
 Parasol.charts[0]  // expose the first Parcoords chart within the Parasol object (zero-indexed)
   .reorderable().shadows().render();  // make chart reorderable with shadows
