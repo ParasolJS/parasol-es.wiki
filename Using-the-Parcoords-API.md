@@ -3,7 +3,7 @@ Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.
 To alter all charts simultaneously, simply chain the Parcoords API to a Parasol object:
 ```javascript
 Parasol.alpha(0.2)  // alter transparency
-	.reorderable()  // make axes dynamically reorderable
+    .reorderable()  // make axes dynamically reorderable
     .color('#03719c')  // specify color
     .shadows()  // add white shadows so text is more readable
     .brushedColor('#fc5a50')  // color when brushed
@@ -38,7 +38,7 @@ Here is the full list of Parcoords API supported by Parasol objects:
 -   dimensions
 -   flipAxes
 -   render
--   reoderable
+-   reorderable
 -   scale
 -   shadows
 -   smoothness
