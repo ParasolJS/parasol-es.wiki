@@ -1,5 +1,25 @@
-Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.com/syntagmatic/parallel-coordinates) and [BigFatDog's ES6 module of Parcoords](https://github.com/BigFatDog/parcoords-es). To allow users to fine tune their parallel coordinates plots with the Parcoords API the same way the Parasol API is implemented. For details about these methods, see the Parcoords libraries listed above.
+Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.com/syntagmatic/parallel-coordinates) and [BigFatDog's ES6 module of Parcoords](https://github.com/BigFatDog/parcoords-es). To allow users to conveniently access the Parcoords API while using Parasol, we've created a Parcoords wrapper that seamlessly integrates with the Parasol API. Simply chain any of the following Parcoords methods to a Parasol object just like you would with the Parasol API:
+-   alpha()
+-   alphaOnBrushed()
+-   brushedColor()
+-   brushReset()
+-   bundleDimension()
+-   bundlingStrength()
+-   color()
+-   composite()
+-   dimensions()
+-   flipAxes()
+-   render()
+-   reorderable()
+-   scale()
+-   shadows()
+-   smoothness()
+-   unhighlight()
+-   unmark()
 
+<b> For additional information on these methods, check out the API references listed at the Parcoords libraries above! </b>
+
+## Examples
 To alter all charts simultaneously, simply chain the Parcoords API to a Parasol object:
 ```javascript
 Parasol.alpha(0.2)  // alter transparency
@@ -26,21 +46,4 @@ Parasol.bundleDimension('cylinders')  // bundle based on number of cylinders (ca
     .bundlingStrength(0.4)  // strength of bundles
     .smoothness(0.2)  // using Bezier curvers instead of linear polylines
 ```
-Here is the full list of Parcoords API supported by Parasol objects:
--   alpha
--   alphaOnBrushed
--   brushedColor
--   brushReset
--   bundleDimension
--   bundlingStrength
--   color
--   composite
--   dimensions
--   flipAxes
--   render
--   reorderable
--   scale
--   shadows
--   smoothness
--   unhighlight
--   unmark
+
