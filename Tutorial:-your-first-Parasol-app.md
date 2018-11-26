@@ -1,8 +1,3 @@
-Located in /Parasol/tutorials
-
-# Creating your first Parasol web application
-author: William Raseman
-
 This tutorial will show you how to make an interactive webpage to support
 multi-objective decision making. Specifically, in this tutorial, we will
 develop an app that allows users to explore a water resources planning
