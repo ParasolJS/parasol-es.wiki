@@ -1,5 +1,3 @@
-## API Reference
-
 The API documentation below is meant to give the user an idea of the features available in Parasol. For additional detail about API arguments, see [this documentation](TODO: add link to JSDoc verion) generated using [JSDoc](http://usejsdoc.org/).
 
 <a name="parasol" href="#parasol">#</a> <b>Parasol</b>(<i>data</i>, <i>config</i>)(<i>selector</i>)
