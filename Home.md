@@ -14,4 +14,4 @@ Parasol offers developers to create web-based parallel coordinates visualization
 
 Building off a great visualization libraries like [d3](https://d3js.org/), [Parcoords](https://github.com/BigFatDog/parcoords-es), and [SlickGrid](http://slickgrid.net/), Parasol makes it easier to link interactive plots and tables together and incorporates clutter reduction techniques like clustering, curve bundling, marking, and highlighting.
 
-To get started developing Parasol apps, checkout the API Reference and Tutorials now!   
+So if you want get started developing Parasol apps, checkout the API Reference and Tutorials now!   
