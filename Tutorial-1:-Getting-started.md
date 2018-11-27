@@ -11,9 +11,9 @@ depends, are hosted on npm.
 
 ## Download Parasol
 Navigate to the [Parasol GitHub page](https://github.com/joshhjacobson/parasol)
-and click on the "Clone or download". If you are familiar with
+and click on the <b>Clone or download</b>. If you are familiar with
 [GitHub Desktop](https://desktop.github.com/) choose that option.
-If not, no problem, just choose "Download ZIP" and unzip the folder once it is
+If not, no problem, just choose <b>Download ZIP</b> and unzip the folder once it is
 finished downloading.
 
 Once you have downloaded Parasol, navigate to the ```parasol``` folder. It should contain the following directories:
@@ -92,7 +92,7 @@ Add the following code to do so:
 Notice that we use <div> tags to divide up the web page. By specifying ids and classes and defining styles for different divs, its easy to edit their form and function. Right now, these divs are empty, but we can use Parasol to bring them to life.  
 
 ### 5. Create the interactive plots
-Last, we get to put the magic of Parasol to work! First, we need to define a function to visualize the data. The function below called <i>visualze()</i> takes in some data as an argument. Then, it passes that data into the <i>Parasol()</i> function which populates the two "parcoords" divs with parallel coordinates.
+Last, we get to put the magic of Parasol to work! First, we need to define a function to visualize the data. The function below called ```visualze()``` takes in some data as an argument. Then, it passes that data into the ```Parasol()``` function which populates the two "parcoords" divs with parallel coordinates.
 
 ```html
 <script>
@@ -126,8 +126,8 @@ directory. Once you're there, enter the following code:
 npm run dev
 ```
 
-This will pull up a web page on one of your browsers with the headers "Demo", "Paper Examples",
-and "Tutorials" with a bunch of links. Click on the "Tutorial 1" link--that's where you will
+This will pull up a web page on one of your browsers with the headers <b>Demo</b>, <b>Paper Examples</b>,
+and <b>Tutorials</b> with a bunch of links. Click on the <i>Tutorial 1</i> link--that's where you will
 find your Parasol application. Voila! Your app should look like this.
 
 ADD PHOTO
@@ -157,7 +157,7 @@ can mark that polyline. To unmark, just uncheck that box. And if you brush on ei
 plot, you'll notice that those changes are reflected in both plots and the data
 table is updated accordingly. Cool!
 
-If couldn't get your application working quite right, check out "Tutorial 1 (completed)" to
+If couldn't get your application working quite right, check out <b>Tutorial 1 (completed)</b> to
 see what the finished product should look like. Within the ```demo``` directory, you can check
 out the code in your text editor by opening ```tutorial-1_completed.html```. 
 
