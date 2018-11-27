@@ -30,7 +30,7 @@ We'll just focus on the ```demo``` directory for this tutorial.
 
 Open ```tutorial-1.html``` within the ```demo``` directory using your favorite text editor (e.g., Notepad++, Atom).
 
-As you probably guessed, this is an HTML (which stands for hypertext markup language) file. With HTML code, developers can design the form and function of a web page with the help of CSS (cascading styling sheets) and a bit of JavaScript.
+As you probably guessed, this is an HTML (hypertext markup language) file. With HTML code, developers can design the form and function of a web page with the help of CSS (cascading styling sheets) and a bit of JavaScript.
 
 It sounds complicated, but its not too bad. We'll take you through it step by step. First let's add the title to the HTML document.
 
@@ -50,7 +50,7 @@ like.
 
 ### 2. Give it some style
 Next, let's specify the style of the webpage. In web development, it is often
-best practices to create a CSS (Cascade Styling Sheets) file which specifies
+best practices to create a CSS file which specifies
 the coloring, formatting, font, size, etc. of your webpage. That way, you can
 reuse CSS files across similar web pages. Don't worry, you won't have to create
 your own, we've already done the heavy lifting. Add the following code to your
@@ -92,7 +92,7 @@ Add the following code to do so:
 Notice that we use <div> tags to divide up the web page. By specifying ids and classes and defining styles for different divs, its easy to edit their form and function. Right now, these divs are empty, but we can use Parasol to bring them to life.  
 
 ### 5. Create the interactive plots
-Last, we get to put the magic of Parasol to work! First, we need to define a function to visualize the data. The function below called ```visualze()``` takes in some data as an argument. Then, it passes that data into the ```Parasol()``` function which populates the two "parcoords" divs with parallel coordinates.
+Last, we get to put the magic of Parasol to work! First, we need to define a function to visualize the data. The function below called ```visualize()``` takes in some data as an argument. Then, it passes that data into the ```Parasol()``` function which populates the two "parcoords" divs with parallel coordinates.
 
 ```html
 <script>
