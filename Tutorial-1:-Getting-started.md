@@ -139,7 +139,7 @@ text editor, save it, and refresh the web page.
 Once your application is up and running, click and drag on any axis to create a brush.
 To remove a brush, click anywhere on the axis outside the brushed region.
 
-![tutorial_figure-2](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-2_fig-1.PNG)
+![tutorial_figure-2](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-1_fig-2.PNG)
 
 Brushing is fun, but we can do more than that!
 
