@@ -139,6 +139,8 @@ text editor, save it, and refresh the web page.
 Once your application is up and running, click and drag on any axis to create a brush.
 To remove a brush, click anywhere on the axis outside the brushed region.
 
+![tutorial_figure-2](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-2_fig-1.PNG)
+
 Brushing is fun, but we can do more than that!
 
 To add an interactive data table and link the plots and tables together, chain the
@@ -153,7 +155,11 @@ To add an interactive data table and link the plots and tables together, chain t
 Save your changes in the text editor and refresh the page. You should see that a
 table has appeared. If you mouse over any row, you'll notice that a single polyline
 will be highlighted in the plots above. If you check the boxes on the table, you
-can mark that polyline. To unmark, just uncheck that box. And if you brush on either
+can mark that polyline. 
+
+![tutorial_figure-3](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-1_fig-3.PNG)
+
+To unmark, just uncheck that box. And if you brush on either
 plot, you'll notice that those changes are reflected in both plots and the data
 table is updated accordingly. Cool!
 
