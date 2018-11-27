@@ -115,7 +115,7 @@ Alternatively, you can write the same code more compactly like this...
 </script>
 ```
 
-Just use whatever version makes the most sense to you!
+Just use whatever version makes the most sense to you! 
 
 ### 6. Editing the application
 
@@ -130,7 +130,7 @@ This will pull up a web page on one of your browsers with the headers <b>Demo</b
 and <b>Tutorials</b> with a bunch of links. Click on the <i>Tutorial 1</i> link--that's where you will
 find your Parasol application. Voila! Your app should look like this.
 
-ADD PHOTO
+![tutorial_figure-1](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-1_fig-1.PNG)
 
 If it doesn't look right, open the JavaScript console (check out [this link](https://webmasters.stackexchange.com/questions/8525/how-do-i-open-the-javascript-console-in-different-browsers) about how)
 to see if you have any errors that you need to fix. If you do have an error, simply correct it in your
