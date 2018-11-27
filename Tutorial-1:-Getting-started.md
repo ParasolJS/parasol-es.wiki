@@ -45,8 +45,7 @@ At the top of the file, add the following code:
 </head>
 ```
 
-This is pretty boilerplate code which defines HTML metadata and the title of the webpage. You can change the title from "Tutorial #1" to whatever you'd
-like.
+This is pretty boilerplate code which defines HTML metadata and the title of the webpage. You can change the title from "Tutorial #1" to whatever you'd like.
 
 ### 2. Give it some style
 Next, let's specify the style of the webpage. In web development, it is often
@@ -89,7 +88,7 @@ Add the following code to do so:
 </body>
 ```
 
-Notice that we use <div> tags to divide up the web page. By specifying ids and classes and defining styles for different divs, its easy to edit their form and function. Right now, these divs are empty, but we can use Parasol to bring them to life.  
+Notice that we use ```<div>``` tags to divide up the web page. By specifying ids and classes and defining styles for different divs, its easy to edit their form and function. Right now, these divs are empty, but we can use Parasol to bring them to life.  
 
 ### 5. Create the interactive plots
 Last, we get to put the magic of Parasol to work! First, we need to define a function to visualize the data. The function below called ```visualize()``` takes in some data as an argument. Then, it passes that data into the ```Parasol()``` function which populates the two "parcoords" divs with parallel coordinates.
