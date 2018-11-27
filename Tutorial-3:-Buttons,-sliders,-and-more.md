@@ -17,10 +17,10 @@ Right now, you can click on the button all you want, but it doesn't actually <i>
 To activate the button, add the following code right below ```ps.charts[0].alpha(0.1)```:
 
 ```javascript
-  // Button: reset brushes
-  d3.select('#reset_brushes').on('click', function() {
-    ps.resetSelections('brushed')
-  });
+// Button: reset brushes
+d3.select('#reset_brushes').on('click', function() {
+  ps.resetSelections('brushed')
+});
 ```
 Congrats! You're first interactive control is up and running. Let's make a couple more buttons. 
 
@@ -29,21 +29,21 @@ A couple useful methods for data manipulation in the Parasol API include ```.kee
 
 Just like before, we can add these buttons in the HTML ```<body>```: 
 ```html
-  <button id="keep_brushed">Keep Brushed Data</button>
-  <button id="remove_brushed">Remove Brushed Data</button>
+<button id="keep_brushed">Keep Brushed Data</button>
+<button id="remove_brushed">Remove Brushed Data</button>
 ```
 
 To activate these buttons, we can add the next few lines below the reset button code:
 ```javascript
-  // 2a. Button: keep brushed data
-  d3.select('#keep_brushed').on('click', function() {
-    ps.keepData('brushed')
-  });
+// 2a. Button: keep brushed data
+d3.select('#keep_brushed').on('click', function() {
+  ps.keepData('brushed')
+});
 
-  // 2b. Button: remove brushed data
-  d3.select('#remove_brushed').on('click', function() {
-    ps.removeData('brushed')
-  });
+// 2b. Button: remove brushed data
+d3.select('#remove_brushed').on('click', function() {
+  ps.removeData('brushed')
+});
 ```
 
 ## 3. Slider: adjust alpha (opacity)
@@ -53,22 +53,22 @@ But hardcoding this value makes it in accessible. By linking an interactive slid
 
 First, add a description of the slider and the slider itself to the HTML ```<body>```: 
 ```html
-  <p>
-    Adjust this slider to alter the opacity of the polylines for the first plot.
-  </p>
-  <input type="range" min="0" max="100" value="10" id="alpha">
+<p>
+  Adjust this slider to alter the opacity of the polylines for the first plot.
+</p>
+<input type="range" min="0" max="100" value="10" id="alpha">
 ```
 Since the range of alpha is fixed between 0 and 1, we use 0 to 100 for the slider (this type of slider only takes integers) and we will divide this input by 100 to get the proper range like this: 
 
 ```javascript
-  d3.select('#alpha').on('change', function() {
-    ps.charts[0].alpha(this.value/100).render();  // update slider value
-  }); 
+d3.select('#alpha').on('change', function() {
+  ps.charts[0].alpha(this.value/100).render();  // update slider value
+}); 
 ```
 If you want the slider to change to opacity of both plots, just remove ```.charts[0]```:
 ```javascript
-  d3.select('#alpha').on('change', function() {
-    ps.alpha(this.value/100).render();  // update slider value
-  }); 
+d3.select('#alpha').on('change', function() {
+  ps.alpha(this.value/100).render();  // update slider value
+}); 
 ```
 
