@@ -151,7 +151,7 @@ Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.
 -   alphaOnBrushed()
 -   brushedColor()
 -   brushReset()
--   bundleDimension()
+-   bundleDimension() - <i>note: bundle dimension variable must be visualized on plot for this to work</i>
 -   bundlingStrength()
 -   color()
 -   composite()
