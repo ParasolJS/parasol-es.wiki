@@ -72,6 +72,4 @@ d3.select('#alpha').on('change', function() {
 }); 
 ```
 
-And that's it! You've completed the first three Parasol tutorials. For more ideas about how to create Parasol applications, check out the other examples provided in the ```parasol/demo``` directory. 
-
-![Congrats](https://goo.gl/images/5QrVBX)
+<b>And that's it!</b> You've completed the first three Parasol tutorials. For more ideas about how to create Parasol applications, check out the other examples provided in the ```parasol/demo``` directory. 
