@@ -61,9 +61,8 @@ But you can also apply these Parcoords methods to individual plots too. For inst
 ps.charts[0].alpha(0.1)
 ```
 
+For a list of more Parcoords methods supported by the Parasol API, check out the API Reference page. 
 
-But you can also just apply these methods to individual plots if you'd like. 
+And that's it! You've finished the second Parasol tutorial. In the next tutorial, we will learn how interactive buttons and sliders can be used to add the final touches to a Parasol app. 
 
-For instance, if you just wanted to make the <i>first</i> plot reorderable, you could write this code instead: 
-```javascript
-ps.charts[0]
+
