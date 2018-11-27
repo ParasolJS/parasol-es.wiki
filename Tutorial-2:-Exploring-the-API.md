@@ -52,9 +52,9 @@ to the Parasol object. Now, if you save and refresh the browser, you can click o
 
 This ```.reorderable()``` comes from the [Parcoords library](https://github.com/BigFatDog/parcoords-es). We've made Parasol wrapper functions for Parcoords methods so that they can be applied the same way that Parasol methods are used. When applied to a Parasol object, these methods affect all plots associated with that object. 
 
-## 3. Transparency
+## 3. Opacity
 
-But you can also apply these Parcoords methods to individual plots too. For instance, if you want to change the transparency of a plot you'd use the ```.alpha()``` method. To alter the transparency of the first plot (or chart), add the following code:
+But you can also apply these Parcoords methods to individual plots too. For instance, if you want to change the transparency of a plot you'd use the ```.alpha()``` method. To alter the opacity of the polylines on the first plot (or chart), add the following code:
 ```javascript
 // since JavaScript is zero-indexed, the first plot is index 0
 ps.charts[0].alpha(0.1)
