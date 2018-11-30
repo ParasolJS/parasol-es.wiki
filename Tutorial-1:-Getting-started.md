@@ -121,10 +121,18 @@ Just use whatever version makes the most sense to you!
 Now let's take a look at our app. Using the command line, navigate to the 'parasol'
 directory. Once you're there, enter the following code:
 
+1. Establish npm environment and dependencies
+```
+npm install
+```
+2. Compile any changes to source (src) files
+```
+npm run build
+```
+3. Test code and view demos in live browser (internal server will be launched, hosting all demos at localhost:3004)
 ```
 npm run dev
 ```
-
 This will pull up a web page on one of your browsers with the headers <b>Demo</b>, <b>Paper Examples</b>,
 and <b>Tutorials</b> with a bunch of links. Click on the <i>Tutorial 1</i> link--that's where you will
 find your Parasol application. Voila! Your app should look like this.
