@@ -1,6 +1,6 @@
 # Parasol API
 
-The API documentation below is meant to give the user an idea of the features available in Parasol. For additional detail about API arguments, see [this documentation](https://github.com/ParasolJS/parasol/blob/master/out/parasol/0.0.0/index.html) generated using [JSDoc](http://usejsdoc.org/).
+The API documentation below is meant to give the user an idea of the features available in Parasol. For additional detail about API arguments, see <a href="https://github.com/ParasolJS/parasol/blob/master/out/parasol/0.0.0/index.html">this documentation</a> generated using [JSDoc](http://usejsdoc.org/).
 
 <a name="parasol" href="#parasol">#</a> <b>Parasol</b>(<i>data</i>, <i>config</i>)(<i>selector</i>)
 
