@@ -28,11 +28,11 @@ We'll just focus on the ```demo``` directory for this tutorial.
 
 ## 3. HTML: Create your webpage
 
-Open ```tutorial-1.html``` within the ```demo``` directory using your favorite text editor (e.g., Notepad++, Atom).
+Open ```tutorial-1.html``` within the ```demo``` directory using your favorite text editor (e.g., [Notepad++](https://notepad-plus-plus.org/), [Atom](https://atom.io/)). This is an HTML (hypertext markup language) file. With HTML code, developers can design the form and function of a web page with the help of CSS (cascading styling sheets) and a bit of JavaScript. And using HTML allows you to customize the look and feel of the app without having to write much code.
 
-As you probably guessed, this is an HTML (hypertext markup language) file. With HTML code, developers can design the form and function of a web page with the help of CSS (cascading styling sheets) and a bit of JavaScript.
+It sounds complicated, but its not too bad. We'll take you through it step by step. The tutorial-1.html file is empty at first, with some comments included to show you which parts of the file you'll eventually fill in. 
 
-It sounds complicated, but its not too bad. We'll take you through it step by step. First let's add the title to the HTML document.
+First let's add the title to the HTML document.
 
 ### 1. Add title and metadata
 At the top of the file, add the following code:
@@ -49,7 +49,7 @@ This is pretty boilerplate code which defines HTML metadata and the title of the
 
 ### 2. Give it some style
 Next, let's specify the style of the webpage. In web development, it is often
-best practices to create a CSS file which specifies
+best practices to create a cascading style sheet (CSS) file which specifies
 the coloring, formatting, font, size, etc. of your webpage. That way, you can
 reuse CSS files across similar web pages. Don't worry, you won't have to create
 your own, we've already done the heavy lifting. Add the following code to your
@@ -76,7 +76,9 @@ driven documents). Although D3 is very powerful, here, we are just using to
 import some data.
 
 ### 4. Add content
-Now, we get to the good part, actually adding content--like text, plots, and data tables--to the web page. For this example, we'll just provide a description of the application and allocate space for two parallel coordinate plots and a data table.
+Now, we get to the good part, actually adding content--like text, plots, and data tables--to the web page. Note that the HTML <body> tag begins the content of the page, and the </body> tag ends it. So if you want to put more content than in this tutorial, you just need to have that content in between the body tags.
+
+For this example, we'll just provide a description of the application and allocate space for two parallel coordinate plots and a data table.
 
 Add the following code to do so:
 
@@ -91,7 +93,9 @@ Add the following code to do so:
 Notice that we use ```<div>``` tags to divide up the web page. By specifying ids and classes and defining styles for different divs, its easy to edit their form and function. Right now, these divs are empty, but we can use Parasol to bring them to life.  
 
 ### 5. Create the interactive plots
-Last, we get to put the magic of Parasol to work! First, we need to define a function to visualize the data. The function below called ```visualize()``` takes in some data as an argument. Then, it passes that data into the ```Parasol()``` function which populates the two "parcoords" divs with parallel coordinates.
+Last, we get to put the magic of Parasol to work! Here we are actually going to write the code that creates our specific Parasol visualizations.
+
+First, we need to define a function to visualize the data. The function below called ```visualize()``` takes in some data as an argument. Then, it passes that data into the ```Parasol()``` function which populates the two "parcoords" divs with parallel coordinates.
 
 ```html
 <script>
@@ -170,9 +174,7 @@ To unmark, just uncheck that box. And if you brush on either
 plot, you'll notice that those changes are reflected in both plots and the data
 table is updated accordingly. Cool!
 
-If couldn't get your application working quite right, check out <b>Tutorial 1 (completed)</b> to
-see what the finished product should look like. Within the ```demo``` directory, you can check
-out the code in your text editor by opening ```tutorial-1_completed.html```. 
+If couldn't get your application working quite right, make sure your code is correct. We've included a second tutorial called <b>Tutorial 1 (completed)</b> so you can see what the finished product should look like. Within the ```demo``` directory, you can check out the code in your text editor by opening ```tutorial-1_completed.html```.
 
 Well that's it for your first Parasol application. Congrats for finishing! In the next tutorial, we'll
 continue to explore the Parasol API. 
