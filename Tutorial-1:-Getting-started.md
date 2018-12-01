@@ -49,7 +49,7 @@ This is pretty boilerplate code which defines HTML metadata and the title of the
 
 ### 2. Give it some style
 Next, let's specify the style of the webpage. In web development, it is often
-best practices to create a cascading style sheet (CSS) file which specifies
+best practices to create a CSS file which specifies
 the coloring, formatting, font, size, etc. of your webpage. That way, you can
 reuse CSS files across similar web pages. Don't worry, you won't have to create
 your own, we've already done the heavy lifting. Add the following code to your
