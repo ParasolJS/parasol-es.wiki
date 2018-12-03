@@ -57,17 +57,15 @@ script to call the CSS files we've created for Parasol apps:
 
 ```html
 <link rel="stylesheet" type="text/css" href="parasol.css">
+<link rel="stylesheet" type="text/css" href="style.css">
 ```
-
-If you are interested in taking a look, these CSS files are located in
-/dist/parcoords.css and /demo/style.css.
 
 ### 3. Load dependencies
 To use Parasol, add these two lines below the rest of your code:
 
 ```html
-<script src="./lib/d3.v5.min.js"></script>
-<script src="./parasol.standalone.js"></script>
+<script src="lib/d3.v5.min.js"></script>
+<script src="parasol.standalone.js"></script>
 ```
 
 The first line (below) allows you to import Parasol to create interactive,
@@ -84,6 +82,7 @@ Add the following code to do so:
 
 ```html
 <body>
+  A simple Parasol application. 
   <div id="plot0" class="parcoords" style="height:200px; width:800px;"></div>
   <div id="plot1" class="parcoords" style="height:200px; width:800px;"></div>
   <div id="grid" class="slickgrid-container" style="height:500px; width:100%;"></div>
@@ -161,6 +160,34 @@ To add an interactive data table and link the plots and tables together, chain t
     var ps = Parasol(data)('.parcoords')  // create Parasol object
       .attachGrid({container: '#grid'})  // attach data table
       .linked()  // link PC plots and data table together
+```
+Combined with the rest of the JavaScript, you code should look like this...
+```html
+<script>
+// create function to create visualize PC and data table
+function visualize(data) {
+  var ps = Parasol(data)('.parcoords')  // create Parasol object
+            .attachGrid({container: '#grid'})  // attach data table
+            .linked()  // link PC plots and data table together
+            // add additional Parasol API below
+}
+
+var data = d3.csv('data/cars.csv')  // read in data
+data.then(visualize)  // pass data into visualize() function
+</script>
+```
+
+Or, if you prefer the more compact notation...
+```html
+<script>
+// create function to create visualize PC and data table
+d3.csv('data/cars.csv').then(function(data) {  // read in data and pass to function
+  var ps = Parasol(data)('.parcoords')  // create Parasol object
+            .attachGrid({container: '#grid'})  // attach data table
+            .linked()  // link PC plots and data table together
+            // add additional Parasol API below
+})
+</script>
 ```
 
 Save your changes in the text editor and refresh the page. You should see that a
