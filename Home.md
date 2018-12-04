@@ -12,6 +12,6 @@ Specifically, we have developed Parasol with multi-objective decision making pro
 
 Parasol offers developers to create web-based parallel coordinates visualizations that include these features and are easily shared with stakeholders, decision makers, and analysts involved in the decision making process. 
 
-Building off a great visualization libraries like [d3](https://d3js.org/), [Parcoords](https://github.com/BigFatDog/parcoords-es), and [SlickGrid](http://slickgrid.net/), Parasol makes it easier to link interactive plots and tables together and incorporates clutter reduction techniques like clustering, curve bundling, marking, and highlighting.
+Building off a great visualization libraries like [D3](https://d3js.org/), [Parcoords](https://github.com/BigFatDog/parcoords-es), and [SlickGrid](http://slickgrid.net/), Parasol makes it easier to link interactive plots and tables together and incorporates clutter reduction techniques like clustering, curve bundling, marking, and highlighting.
 
 To get started developing with Parasol, please reference the [API](https://github.com/ParasolJS/parasol/wiki/API-Reference) and tutorials on the sidebar.
