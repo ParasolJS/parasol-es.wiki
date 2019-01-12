@@ -10,8 +10,8 @@ In an HTML script, create charts that we want to link together.
 ```html
 // make a couple empty parallel coordinate charts of class "parcoords"
 <body>
-<div id="plot0" class="parcoords" style="height:200px; width:800px;"></div>
-<div id="plot1" class="parcoords" style="height:200px; width:800px;"></div>
+<div id="p0" class="parcoords" style="height:200px; width:800px;"></div>
+<div id="p1" class="parcoords" style="height:200px; width:800px;"></div>
 </body>
 ```
 Then, use the following form to import data and bind the charts together into a Parasol object.
@@ -32,8 +32,8 @@ To attach an interactive data table using <b>attachGrid()</b>, we  need to inclu
 ```html
 // allocate space for parallel coordinates and SlickGrid data table
 <body>
-<div id="plot0" class="parcoords" style="height:200px; width:800px;"></div>
-<div id="plot1" class="parcoords" style="height:200px; width:800px;"></div>
+<div id="p0" class="parcoords" style="height:200px; width:800px;"></div>
+<div id="p1" class="parcoords" style="height:200px; width:800px;"></div>
 <div id="grid" class="slickgrid-container" style="width:100%;height:500px;"> </div>
 </body>
 ```
@@ -54,10 +54,10 @@ The <i>palette</i> argument defaults to d3.schemeCategory10. For other color opt
 Example usage:  
 ```javascript
 // specify three clusters, display on first and second plots (zero-indexed)
-Parasol.cluster({k: 3, displayIDs[0,1]});
+ps.cluster({k: 3, displayIDs[0,1]});
 
 // note, that if there are only two parallel coordinates plots, the follow code will be equivalent
-Parasol.cluster({k: 3});
+ps.cluster({k: 3});
 ```
 <a name="export_data" href="#export_data">#</a> Parasol.<b>exportData</b>(<i>selection</i>, <i>filename</i>)
 
@@ -68,16 +68,16 @@ Export selected data to new csv and download. If no filename is specified, the n
 Example usage:  
 ```javascript
 // export only brushed data
-Parasol.exportData(selection = 'brushed', filename = 'filename1.csv');
+ps.exportData(selection = 'brushed', filename = 'filename1.csv');
 
 // export only marked data
-Parasol.exportData(selection = 'marked');  // filename will be 'parasol_data.csv'
+ps.exportData(selection = 'marked');  // filename will be 'parasol_data.csv'
 
 // export both brushed and marked data
-Parasol.exportData(selection = 'selected', filename = 'filename2.csv');
+ps.exportData(selection = 'selected', filename = 'filename2.csv');
 
 // export all data
-Parasol.exportData(selection = 'all');  // filename will be 'parasol_data.csv'
+ps.exportData(selection = 'all');  // filename will be 'parasol_data.csv'
 ```
 <a name="update_grid" href="#update_grid">#</a> Parasol.<b>updateGrid</b>(<i>data</i>, <i>columns</i>)
 
@@ -89,7 +89,7 @@ Hide a set of axes globally or from specific charts. See related <a href="#show_
 
 ```javascript
 // hide the an axis called 'name' from all charts
-Parasol.hideAxes(['name']);
+ps.hideAxes(['name']);
 
 // hide certain axes on specific charts using cars.csv data
 var partition = {
@@ -119,7 +119,7 @@ Reset selections (i.e. brushed or marked data).
 Specify the structure (or layout) of the parallel coordinates plots.  
 ```javascript
 // specify which variables (from cars.csv) appear on which chart
-Parasol.setAxesLayout({
+ps.setAxesLayout({
   0: ['displacement (cc)', 'power (hp)','0-60 mph (s)'],
   1: ['economy (mpg)', 'cylinders','weight (lb)']
 })
@@ -142,7 +142,7 @@ Example usage:
     "0-60 mph (s)": 1
   };
 
-  Parasol.weightedSums({ weights: weights })
+  ps.weightedSums({ weights: weights })
 ```
 # Parcoords API 
 
@@ -170,27 +170,20 @@ Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.
 ## Examples
 To alter <u>all charts</u> simultaneously, simply chain the Parcoords API to a Parasol object:
 ```javascript
-Parasol.alpha(0.2)  // alter transparency
+ps.alpha(0.2)  // alter transparency
     .reorderable()  // make axes dynamically reorderable
     .color('#03719c')  // specify color
     .shadows()  // add white shadows so text is more readable
     .brushedColor('#fc5a50')  // color when brushed
+    .bundleDimension('cylinders')  // bundle based on number of cylinders (cars.csv)
+    .bundlingStrength(0.4)  // strength of bundles
+    .smoothness(0.2)  // using Bezier curvers instead of linear polylines
     .render();  // render plot
 ```
 You can also access each chart of a Parasol object <u>individually</u> using <b>charts</b>. For instance:
 ```javascript
-Parasol.charts[0]  // expose the first Parcoords chart within the Parasol object (zero-indexed)
+ps.charts[0]  // expose the first Parcoords chart within the Parasol object (zero-indexed)
   .reorderable().shadows().render();  // make chart reorderable with shadows
-Parasol.charts[1]  // expose the second Parcoords chart
+ps.charts[1]  // expose the second Parcoords chart
   .color("rgba(128,0,128,0.3)").alpha(0.6).render();  // make plot transparent purple
-```
-To use the <i>bundling</i> features of Parcoords, you must also include slyvester.js in your HTML document. For instance, by using the file structure in this repo...
-```html
-<script src="./lib/slyvester.js"></script>
-```
-After including slyvester.js, you can bundle away!
-```javascript
-Parasol.bundleDimension('cylinders')  // bundle based on number of cylinders (cars.csv)
-    .bundlingStrength(0.4)  // strength of bundles
-    .smoothness(0.2)  // using Bezier curvers instead of linear polylines
 ```
