@@ -96,7 +96,7 @@ var partition = {
     0: ['displacement (cc)'],  // hide one axis from the first chart
     1: ['cylinders', 'power (hp)']  // hide two axes from the second chart
 }
-Parasol.hideAxes(partition);
+ps.hideAxes(partition);
 ```
 <a name="keep_data" href="#keep_data">#</a> Parasol.<b>keepData</b>(<i>selection</i>)
 
