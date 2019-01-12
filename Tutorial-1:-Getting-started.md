@@ -83,8 +83,8 @@ Add the following code to do so:
 ```html
 <body>
   A simple Parasol application. 
-  <div id="plot0" class="parcoords" style="height:200px; width:800px;"></div>
-  <div id="plot1" class="parcoords" style="height:200px; width:800px;"></div>
+  <div id="p0" class="parcoords" style="height:200px; width:800px;"></div>
+  <div id="p1" class="parcoords" style="height:200px; width:800px;"></div>
   <div id="grid" class="slickgrid-container" style="height:500px; width:100%;"></div>
 </body>
 ```
@@ -140,7 +140,7 @@ This will pull up a web page on one of your browsers with the headers <b>Demo</b
 and <b>Tutorials</b> with a bunch of links. Click on the <i>Tutorial 1</i> link--that's where you will
 find your Parasol application. Voila! Your app should look like this.
 
-![tutorial_figure-1](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-1_fig-1.PNG)
+![tutorial_figure-1](https://github.com/joshhjacobson/parasol/blob/master/img/tutorial-1_fig-1.PNG)
 
 If it doesn't look right, open the JavaScript console (check out [this link](https://webmasters.stackexchange.com/questions/8525/how-do-i-open-the-javascript-console-in-different-browsers) about how)
 to see if you have any errors that you need to fix. If you do have an error, simply correct it in your
@@ -149,7 +149,7 @@ text editor, save it, and refresh the web page.
 Once your application is up and running, click and drag on any axis to create a brush.
 To remove a brush, click anywhere on the axis outside the brushed region.
 
-![tutorial_figure-2](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-1_fig-2.PNG)
+![tutorial_figure-2](https://github.com/joshhjacobson/parasol/blob/master/img/tutorial-1_fig-2.PNG)
 
 Brushing is fun, but we can do more than that!
 
@@ -195,7 +195,7 @@ table has appeared. If you mouse over any row, you'll notice that a single polyl
 will be highlighted in the plots above. If you check the boxes on the table, you
 can mark that polyline. 
 
-![tutorial_figure-3](https://github.com/joshhjacobson/parasol/blob/master/images/tutorial-1_fig-3.PNG)
+![tutorial_figure-3](https://github.com/joshhjacobson/parasol/blob/master/img/tutorial-1_fig-3.PNG)
 
 To unmark, just uncheck that box. And if you brush on either
 plot, you'll notice that those changes are reflected in both plots and the data
