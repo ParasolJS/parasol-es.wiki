@@ -32,9 +32,7 @@ To do so, let's modify the code like this...
             .cluster({k: 3, vars: cluster_vars})
 ```
 
-Like we did in the first tutorial, navigate to the ```parasol``` directory in the command line and enter 
-```npm run dev``` to pull up the links to Parasol web applications. Click on <b>Tutorial 2</b> to see your 
-progress. 
+Like we did in the first tutorial, open the Tutorial-2 HTML file in your browser to see your progress. 
 
 You'll notice that the parallel coordinates plots are now colored based on the clusters and that a new column has been added to the data table. If you would like, you can include the clusters in the parallel coordinates plots with this simple edit: 
 ```javascript
