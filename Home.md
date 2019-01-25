@@ -1,4 +1,4 @@
-![logo](https://github.com/ParasolJS/parasol/blob/master/img/parasol_logo.png)
+![logo](https://github.com/ParasolJS/parasol/blob/master/img/parasol_logo-black.png)
 
 ## What is Parasol?
 
