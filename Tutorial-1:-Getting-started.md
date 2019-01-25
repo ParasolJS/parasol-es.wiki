@@ -3,12 +3,6 @@ Welcome to your first Parasol tutorial! This tutorial will walk you through maki
 - Import data and create a Parasol object
 - Create linked, interactive plots and data tables
 
-## Install npm
-To use Parasol, you must first [install npm](https://www.npmjs.com/get-npm)
-(Node Package Manager) on your machine. npm hosts open source packages which
-can be freely used by JavaScript developers. Parasol and packages on which it
-depends, are hosted on npm.
-
 ## Download Parasol
 Navigate to the [Parasol GitHub page](https://github.com/joshhjacobson/parasol)
 and click on the <b>Clone or download</b>. If you are familiar with
@@ -30,9 +24,7 @@ We'll just focus on the ```demo``` directory for this tutorial.
 
 Open ```tutorial-1.html``` within the ```demo``` directory using your favorite text editor (e.g., [Notepad++](https://notepad-plus-plus.org/), [Atom](https://atom.io/)). This is an HTML (hypertext markup language) file. With HTML code, developers can design the form and function of a web page with the help of CSS (cascading styling sheets) and a bit of JavaScript. And using HTML allows you to customize the look and feel of the app without having to write much code.
 
-It sounds complicated, but its not too bad. We'll take you through it step by step. The tutorial-1.html file is empty at first, with some comments included to show you which parts of the file you'll eventually fill in. 
-
-First let's add the title to the HTML document.
+The tutorial-1.html file is empty at first, with some comments included to show you which parts of the file you'll eventually fill in. First let's add the title to the HTML document.
 
 ### 1. Add title and metadata
 At the top of the file, add the following code:
@@ -49,7 +41,7 @@ This is pretty boilerplate code which defines HTML metadata and the title of the
 
 ### 2. Give it some style
 Next, let's specify the style of the webpage. In web development, it is often
-best practices to create a CSS file which specifies
+best practice to create a CSS file which specifies
 the coloring, formatting, font, size, etc. of your webpage. That way, you can
 reuse CSS files across similar web pages. Don't worry, you won't have to create
 your own, we've already done the heavy lifting. Add the following code to your
@@ -64,11 +56,11 @@ script to call the CSS files we've created for Parasol apps:
 To use Parasol, add these two lines below the rest of your code:
 
 ```html
-<script src="lib/d3.v5.min.js"></script>
 <script src="parasol.standalone.js"></script>
+<script src="lib/d3.v5.min.js"></script>
 ```
 
-The first line (below) allows you to import Parasol to create interactive,
+The first line allows you to import Parasol to create interactive,
 linked parallel coordinate plots. In the second line, we import D3 (data-
 driven documents). Although D3 is very powerful, here, we are just using to
 import some data.
@@ -117,28 +109,11 @@ Alternatively, you can write the same code more compactly like this...
 </script>
 ```
 
-Just use whatever version makes the most sense to you! 
+Use whatever version makes the most sense to you! 
 
 ### 6. Editing the application
 
-Now let's take a look at our app. Using the command line, navigate to the 'parasol'
-directory. Once you're there, enter the following code:
-
-1. Establish npm environment and dependencies
-```
-npm install
-```
-2. Compile any changes to source (src) files
-```
-npm run build
-```
-3. Test code and view demos in live browser (internal server will be launched, hosting all demos at localhost:3004)
-```
-npm run dev
-```
-This will pull up a web page on one of your browsers with the headers <b>Demo</b>, <b>Paper Examples</b>,
-and <b>Tutorials</b> with a bunch of links. Click on the <i>Tutorial 1</i> link--that's where you will
-find your Parasol application. Voila! Your app should look like this.
+Now let's take a look at our app. In your file manager, double-click the HTML file to open your Parasol application in your browser of choice. Voila! Your app should look like this.
 
 ![tutorial_figure-1](https://github.com/joshhjacobson/parasol/blob/master/img/tutorial-1_fig-1.PNG)
 
