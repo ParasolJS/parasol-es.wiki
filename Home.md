@@ -1,10 +1,10 @@
-![logo](https://github.com/joshhjacobson/parasol/blob/master/img/parasol_logo.png)
+![logo](https://github.com/ParasolJS/parasol/blob/master/img/parasol_logo.png)
 
 ## What is Parasol?
 
 Parallel coordinates are great for visualizing large multivariate data. These visualizations are most effective when they are interactive. That way, a user can dynamically filter, rearrange, and analyze the data to gain insights about these typically unwieldy data sets.
 
-![basic_plot](https://github.com/joshhjacobson/parasol/blob/master/img/basic.png)
+![basic_plot](https://github.com/ParasolJS/parasol/blob/master/img/basic.png)
 
 Since the best practices around parallel coordinates plots are still in active development, we've created Parasol to incorporate state of the art techniques that we have seen in the literature. 
 
