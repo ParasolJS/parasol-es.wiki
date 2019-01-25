@@ -157,6 +157,8 @@ Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.
 -   composite()
 -   dimensions()
 -   flipAxes()
+-   highlight()
+-   mark()
 -   render()
 -   reorderable()
 -   scale()
