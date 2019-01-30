@@ -54,7 +54,7 @@ The <i>palette</i> argument defaults to d3.schemeCategory10. For other color opt
 Example usage:  
 ```javascript
 // specify three clusters, display on first and second plots (zero-indexed)
-ps.cluster({k: 3, displayIDs[0,1]});
+ps.cluster({k: 3, displayIDs: [0,1]});
 
 // note, that if there are only two parallel coordinates plots, the follow code will be equivalent
 ps.cluster({k: 3});
