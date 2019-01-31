@@ -7,7 +7,7 @@ In the first two tutorials, you've learned how to create plots and data tables u
 
 We learned in the first tutorial that you can add and remove brushes with a couple clicks. However, if you end up using several brushes, it would be nice if there was a button that could reset every brush instead of removing them individually. 
 
-To add this feature, we need to create the button and add the reset functionality. Let's start by adding the button by including the following code between the ```<body>``` tags in ```tutorial-3.html``` within ```parasol/demo```: 
+To add this feature, we need to create the button and add the reset functionality. Let's start by adding the button by including the following code between the ```<body>``` tags in ```tutorial-3.html``` within ```parasol-es/demo```: 
 
 ```html
 <button id="reset_brushes">Reset Brushes</button>
@@ -72,4 +72,4 @@ d3.select('#alpha').on('change', function() {
 }); 
 ```
 
-<b>And that's it!</b> You've completed the first three Parasol tutorials. For more ideas about how to create Parasol applications, check out the other examples provided in the ```parasol/demo``` directory. 
+<b>And that's it!</b> You've completed the first three Parasol tutorials. For more ideas about how to create Parasol applications, check out the other examples provided in the ```parasol-es/demo``` directory. 
