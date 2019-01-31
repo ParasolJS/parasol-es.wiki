@@ -114,7 +114,7 @@ Use whatever version makes the most sense to you!
 
 Now let's take a look at our app. In your file manager, double-click the HTML file to open your Parasol application in your browser of choice. Voila! Your app should look like this.
 
-![tutorial_figure-1](https://github.com/joshhjacobson/parasol-es/blob/master/img/tutorial-1_fig-1.PNG)
+![tutorial_figure-1](https://github.com/ParasolJS/parasol-es/blob/master/img/tutorial-1_fig-1.PNG)
 
 If it doesn't look right, open the JavaScript console (check out [this link](https://webmasters.stackexchange.com/questions/8525/how-do-i-open-the-javascript-console-in-different-browsers) about how)
 to see if you have any errors that you need to fix. If you do have an error, simply correct it in your
@@ -123,7 +123,7 @@ text editor, save it, and refresh the web page.
 Once your application is up and running, click and drag on any axis to create a brush.
 To remove a brush, click anywhere on the axis outside the brushed region.
 
-![tutorial_figure-2](https://github.com/joshhjacobson/parasol-es/blob/master/img/tutorial-1_fig-2.PNG)
+![tutorial_figure-2](https://github.com/ParasolJS/parasol-es/blob/master/img/tutorial-1_fig-2.PNG)
 
 Brushing is fun, but we can do more than that!
 
@@ -169,7 +169,7 @@ table has appeared. If you mouse over any row, you'll notice that a single polyl
 will be highlighted in the plots above. If you check the boxes on the table, you
 can mark that polyline. 
 
-![tutorial_figure-3](https://github.com/joshhjacobson/parasol-es/blob/master/img/tutorial-1_fig-3.PNG)
+![tutorial_figure-3](https://github.com/ParasolJS/parasol-es/blob/master/img/tutorial-1_fig-3.PNG)
 
 To unmark, just uncheck that box. And if you brush on either
 plot, you'll notice that those changes are reflected in both plots and the data
