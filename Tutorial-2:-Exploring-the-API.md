@@ -3,7 +3,7 @@ Once you create a simple application (like we did in the first tutorial), its ea
 - Make axes dynamically reorderable
 - Adjust polyline opacity
 
-Let's get started! Navigate to ```parasol/demo``` and open ```tutorial-2.html``` in your favorite text editor. It is basically the same as the finished product from Tutorial 1. For this tutorial, we will strictly focus on the JavaScript part of the HTML document. That means the code between ```<script>``` and ```</script>``` at the end of the document. 
+Let's get started! Navigate to ```parasol-es/demo``` and open ```tutorial-2.html``` in your favorite text editor. It is basically the same as the finished product from Tutorial 1. For this tutorial, we will strictly focus on the JavaScript part of the HTML document. That means the code between ```<script>``` and ```</script>``` at the end of the document. 
 
 ## 1. Clustering
 
