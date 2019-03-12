@@ -129,7 +129,7 @@ ps.setAxesLayout({
 
 Show a set of axes once they have been hidden. See related <a href="#hide_axes">Parasol.hideAxes</a>.
 
-<a name="weighted_sums" href="#weighted_sums">#</a> Parasol.<b>weightedSums</b>(<i>weights</i>, <i>displayIDs</i>, <i>norm</i>)
+<a name="weighted_sum" href="#weighted_sum">#</a> Parasol.<b>weightedSum</b>(<i>weights</i>, <i>displayIDs</i>, <i>norm</i>)
 
 Compute individual aggregate scores for each solution based on user specified weights.
 
@@ -142,7 +142,7 @@ Example usage:
     "0-60 mph (s)": 1
   };
 
-  ps.weightedSums({ weights: weights })
+  ps.weightedSum({ weights: weights })
 ```
 # Parcoords API 
 
