@@ -23,7 +23,7 @@ We'll just focus on the ```demo``` directory for this tutorial.
 
 Open ```tutorial-1.html``` within the ```demo``` directory using your favorite text editor (e.g., [Notepad++](https://notepad-plus-plus.org/), [Atom](https://atom.io/)). This is an HTML (hypertext markup language) file. With HTML code, developers can design the form and function of a web page with the help of CSS (cascading styling sheets) and a bit of JavaScript. And using HTML allows you to customize the look and feel of the app without having to write much code.
 
-The tutorial-1.html file is empty at first, with some comments included to show you which parts of the file you'll eventually fill in. First let's add the title to the HTML document.
+The tutorial-1.html file is empty at first, with some comments included to show you which parts of the file you'll eventually fill in. First, let's add the title to the HTML document.
 
 ### 1. Add title and metadata
 At the top of the file, add the following code:
@@ -65,7 +65,7 @@ driven documents). Although D3 is very powerful, here, we are just using to
 import some data.
 
 ### 4. Add content
-Now, we get to the good part, actually adding content--like text, plots, and data tables--to the web page. Note that the HTML <body> tag begins the content of the page, and the </body> tag ends it. So if you want to put more content than in this tutorial, you just need to have that content in between the body tags.
+Now, we get to the good part, actually adding content--like text, plots, and data tables--to the web page. Note that the HTML ```<body>``` tag begins the content of the page, and the ```</body>``` tag ends it. So if you want to put more content than in this tutorial, you just need to have that content in between the body tags.
 
 For this example, we'll just provide a description of the application and allocate space for two parallel coordinate plots and a data table.
 
@@ -112,13 +112,13 @@ Use whatever version makes the most sense to you!
 
 ### 6. Editing the application
 
-Now let's take a look at our app. In your file manager, double-click the HTML file to open your Parasol application in your browser of choice. Voila! Your app should look like this.
+Now let's take a look at our app. In your file manager, double-click the HTML file (```tutorial-1.html```) to open your Parasol application in your browser of choice. Voila! Your app should look like this.
 
 ![tutorial_figure-1](https://github.com/ParasolJS/parasol-es/blob/master/img/tutorial-1_fig-1.PNG)
 
 If it doesn't look right, open the JavaScript console (check out [this link](https://webmasters.stackexchange.com/questions/8525/how-do-i-open-the-javascript-console-in-different-browsers) about how)
-to see if you have any errors that you need to fix. If you do have an error, simply correct it in your
-text editor, save it, and refresh the web page.
+to see if you have any errors that you need to fix. If you do have an error, try to correct it in your
+text editor, save it, and refresh the web page. If you cannot resolve the error and you believe there is an issue with Parasol, please report your problem to the [Issues page](https://github.com/ParasolJS/parasol-es/issues). 
 
 Once your application is up and running, click and drag on any axis to create a brush.
 To remove a brush, click anywhere on the axis outside the brushed region.
@@ -175,7 +175,7 @@ To unmark, just uncheck that box. And if you brush on either
 plot, you'll notice that those changes are reflected in both plots and the data
 table is updated accordingly. Cool!
 
-If couldn't get your application working quite right, make sure your code is correct. We've included a second tutorial called <b>Tutorial 1 (completed)</b> so you can see what the finished product should look like. Within the ```demo``` directory, you can check out the code in your text editor by opening ```tutorial-1_completed.html```.
+If couldn't get your application working, we've provided example code for a working application called ```tutorial-1_completed.html```, which is located in the ```demo``` directory. To play around with the working example, double-click on the ```tutorial-1.html_completed.html``` in your file explorer to bring up the application in a web browser. 
 
 Well that's it for your first Parasol application. Congrats for finishing! In the next tutorial, we'll
 continue to explore the Parasol API. 
