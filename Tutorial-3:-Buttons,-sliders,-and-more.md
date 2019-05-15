@@ -71,6 +71,4 @@ d3.select('#alpha').on('change', function() {
   ps.alpha(this.value/100).render();  // update slider value
 }); 
 ```
-<b>Nice work!</b> You've completed the first three Parasol tutorials. For more ideas about how to create Parasol applications, check out the other examples provided in the ```parasol-es/demo``` directory. 
-
-So far, you've been opening Parasol apps locally by opening HTML documents from your computer. If you want others to be able to access these apps online, you'll need to host them on a website. The next tutorial will show you how to do that. 
+<b>Nice work!</b> You've completed the first three Parasol tutorials. For more ideas about how to create Parasol applications, check out the other examples provided in the ```parasol-es/demo``` directory.  
