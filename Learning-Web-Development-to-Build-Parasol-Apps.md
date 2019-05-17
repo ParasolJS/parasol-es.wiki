@@ -1,5 +1,5 @@
 # Background on web development
-Parasol is used to build web-based applications, so understanding some web development will help Parasol app developers troubleshoot issues with their visualizations and give them more control over the form and function of their apps. The three most fundamental web technologies are HTML (Hypertext Markup Language), JavaScript, and CSS (Cascading Style Sheets). 
+Parasol is used to create web-based applications, so understanding some web development will help Parasol app developers troubleshoot issues with their visualizations and give them more control over the form and function of their apps. The three most fundamental web technologies are HTML (Hypertext Markup Language), JavaScript, and CSS (Cascading Style Sheets). 
 
 <img src="https://github.com/ParasolJS/parasol-es/blob/master/img/html-css-javascript.PNG" width="50%" height=auto alt="HTML, JavaScript, and CSS" align="middle">
 
