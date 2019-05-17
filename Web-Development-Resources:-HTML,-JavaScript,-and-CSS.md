@@ -1,3 +1,4 @@
+
 Parasol is used to build web-based applications, so understanding some web development will help Parasol app developers troubleshoot issues with their visualizations and give them more control over the form and function of their apps. The three most fundamental web technologies are HTML (Hypertext Markup Language), JavaScript, and CSS (Cascading Style Sheets). HTML code dictates the structure of the webpage, the styling is described in CSS, and JavaScript provides the computational engine and interactivity. Creating a webpage requires a familiarity with web technologies and an understanding of how they communicate with one another. Below I have compiled a list of resources for Parasol users interested in learning more about web development. 
 
 # HTML
@@ -16,6 +17,10 @@ To use those libraries and create our Parasol app, we create another ```<script>
 ```
 
 # CSS
-The aesthetics (i.e., font size and formatting, layout) of a web page can be altered directly from HTML, or imported from an external CSS file. CSS files are 
+The aesthetics (i.e., font size and formatting, layout) of a web page can be altered directly from HTML, or imported from an external CSS file. CSS files are often preferred because these files can change the style and formatting of a website across multiple HTML documents. Using CSS files is typically easier for other developers to follow (changing the look of a webpage in HTML can get buried in code and hard to find) and less error prone. 
 
-often preferred because these files can change the style and formatting of a website across multiple HTML documents. Using CSS files is typically easier for other developers to follow (changing the look of a webpage in HTML can get buried in code and hard to find) and less error prone. 
+For example, we import two CSS files for each of our Parasol tutorials with the following code: 
+```html
+<link rel="stylesheet" type="text/css" href="parasol.css">
+<link rel="stylesheet" type="text/css" href="style.css">
+```
