@@ -8,9 +8,7 @@ HTML code dictates the structure of the webpage, the styling is described in CSS
 ## Web development resources 
 There are many resources that will help you get up and running with web development, but I found [Interneting Is Hard](https://internetingishard.com/) worked best for me. It is well-written and just plain beautiful. I'd start with their [introduction to HTML, JavaScript, and CSS](https://internetingishard.com/html-and-css/introduction/) and start going through their tutorials to get a feel for web development. 
 
-I also found that posts on [W3Schools](https://www.w3schools.com/) to be an invaluable resource. It has bite-sized, interactive examples for HTML, CSS, and JavaScript. I mostly use it as a reference to look up specific topics that I'm interested in. 
-
-And like any programming project, good 'ol [Google](google.com) and [StackOverflow](stackoverflow.com) will also be your friend.  
+I also found posts on [W3Schools](https://www.w3schools.com/) to be an invaluable resource. The W3Schools website has bite-sized, interactive examples for HTML, CSS, and JavaScript. I mostly use it as a reference to look up specific topics that I'm interested in. And like any programming project, good 'ol [Google](google.com) and [StackOverflow](stackoverflow.com) will also be your friend.  
 
 Web development is a huge topic and it's easy to get lost in all the possibilities. If you are just trying to learn it to build better Parasol apps, make sure you check out the [source code for the Parasol demo apps and tutorials](https://github.com/ParasolJS/parasol-es/tree/master/demo). There is a lot of code you can reuse and things you can learn from editing and combining existing examples. For more context on how HTML, JavaScript, and CSS are used in our examples, see the sections below. 
 
