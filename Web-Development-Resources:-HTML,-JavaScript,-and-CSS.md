@@ -1,6 +1,8 @@
-![html-css-javascript](https://github.com/ParasolJS/parasol-es/blob/master/img/html-css-javascript.png)
+Parasol is used to build web-based applications, so understanding some web development will help Parasol app developers troubleshoot issues with their visualizations and give them more control over the form and function of their apps. The three most fundamental web technologies are HTML (Hypertext Markup Language), JavaScript, and CSS (Cascading Style Sheets). 
 
-Parasol is used to build web-based applications, so understanding some web development will help Parasol app developers troubleshoot issues with their visualizations and give them more control over the form and function of their apps. The three most fundamental web technologies are HTML (Hypertext Markup Language), JavaScript, and CSS (Cascading Style Sheets). HTML code dictates the structure of the webpage, the styling is described in CSS, and JavaScript provides the computational engine and interactivity. Creating a webpage requires a familiarity with web technologies and an understanding of how they communicate with one another. Below I have compiled a list of resources for Parasol users interested in learning more about web development. 
+<img src="https://github.com/ParasolJS/parasol-es/blob/master/img/html-css-javascript.PNG" width="50%" height=auto alt="HTML, JavaScript, and CSS" align="middle">
+
+HTML code dictates the structure of the webpage, the styling is described in CSS, and JavaScript provides the computational engine and interactivity. Creating a webpage requires a familiarity with web technologies and an understanding of how they communicate with one another. Below I have compiled a list of resources for Parasol users interested in learning more about web development. 
 
 # HTML
 
@@ -25,3 +27,5 @@ For example, we import two CSS files for each of our Parasol tutorials with the 
 <link rel="stylesheet" type="text/css" href="parasol.css">
 <link rel="stylesheet" type="text/css" href="style.css">
 ```
+
+To edit the styling of the two CSS files above and avoid unintended consequences, create copies and rename the files (e.g., can name the copy of ```parasol.css``` to ```my_parasol.css```), make changes to the file, and load ```my_parasol.css``` instead of ```parasol.css```. 
