@@ -19,7 +19,7 @@ Once you have downloaded Parasol, navigate to the ```parasol-es``` folder. It sh
 
 We'll just focus on the ```demo``` directory for this tutorial.
 
-## 3. HTML: Create your webpage
+## HTML: Create your webpage
 
 Open ```tutorial-1.html``` within the ```demo``` directory using your favorite text editor (e.g., [Notepad++](https://notepad-plus-plus.org/), [Atom](https://atom.io/)). This is an HTML (hypertext markup language) file. With HTML code, developers can design the form and function of a web page with the help of CSS (cascading styling sheets) and a bit of JavaScript. And using HTML allows you to customize the look and feel of the app without having to write much code.
 
@@ -110,11 +110,23 @@ Alternatively, you can write the same code more compactly like this...
 
 Use whatever version makes the most sense to you! 
 
-### 6. Editing the application
+### 6. Viewing and editing your app
 
-Now let's take a look at our app. In your file manager, double-click the HTML file (```tutorial-1.html```) to open your Parasol application in your browser of choice. Voila! Your app should look like this.
+Since our app is designed for the web, to view it we need to host it on a server. But what's a server? When you are on the internet, every time you go to a new webpage, the files that make up that page is held in storage on a computer. This computer's job is to "serve" you that webpage and so you, the "client", can access it. Check out [this video](https://www.youtube.com/watch?v=TQQA8RpKxqg) for a more complete explanation. 
+
+If we are creating a web application and want to test it out before hosting it online, we can use our own computer as a makeshift server, which is known as a "localhost" or internal server. There are many ways to do this, but we will use npm (Node Package Manager) to do so.  
+
+#### Download npm and use it to create a localhost
+To install npm, follow the directions on this page: [https://www.npmjs.com/get-npm](https://www.npmjs.com/get-npm). Once you've done so, open a terminal and run ```npm -v``` to confirm it has been installed correctly. Next, navigate to the ```parasol-es``` directory that you cloned or downloaded from the Parasol GitHub repo.
+
+Run the following command to create a localhost and view your Parasol app:
+```npm run dev```
+
+This will open a webpage with links to Parasol application examples. Under the **Tutorials** header, click on the link for **Tutorial 1** to view your progress. Voila! Your app should look like this.
 
 ![tutorial_figure-1](https://github.com/ParasolJS/parasol-es/blob/master/img/tutorial-1_fig-1.PNG)
+
+#### Editing the application
 
 If it doesn't look right, open the JavaScript console (check out [this link](https://webmasters.stackexchange.com/questions/8525/how-do-i-open-the-javascript-console-in-different-browsers) about how)
 to see if you have any errors that you need to fix. If you do have an error, try to correct it in your
