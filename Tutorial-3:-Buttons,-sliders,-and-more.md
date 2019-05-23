@@ -3,7 +3,7 @@ In the first two tutorials, you've learned how to create plots and data tables u
 - Add a button to keep/remove brushed data from plot
 - Add a slider to alter transparency
 
-To view your Parasol app from this tutorial, open the terminal, navigate to the ```parasol-es``` directory, and enter ```npm run dev```. This will open a webpage of Parasol applications. Click on Tutorial 3 to view the app from this tutorial. When you make changes to the source code (i.e., ```parasol-es/demo/tutorial.html```), make sure you save them in your text editor and refresh the browser to see the results. 
+To view your Parasol app from this tutorial, open the terminal, navigate to the ```parasol-es``` directory, and enter ```npm run dev```. This will open a webpage of Parasol applications. Click on **Tutorial 3** to view the app from this tutorial. When you make changes to the source code (i.e., ```parasol-es/demo/tutorial.html```), make sure you save them in your text editor and refresh the browser to see the results. 
 
 ## 1. Button: Reset brushes
 
