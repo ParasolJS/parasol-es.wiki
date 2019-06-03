@@ -1,1 +1,0 @@
-How to host a Parasol app on a website
