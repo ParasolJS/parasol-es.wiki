@@ -122,4 +122,4 @@ var data = d3.csv("https://raw.githubusercontent.com/ParasolJS/parasol-es/master
 ## Run and share your app
 If you press the "Run" button, you should have a working Parasol app! That's pretty amazing stuff if you ask me. 
 
-By saving your fiddle and you can provide it to anyone with access to the internet. For example, click the following link for [my JSFiddle for the complete Tutorial #3 code](https://jsfiddle.net/wraseman/vy3zg6dx/){target="_blank"} or [another Parasol app I made](https://jsfiddle.net/wraseman/pzuLw9hn/){target="_blank"}. 
+By saving your fiddle and you can provide it to anyone with access to the internet. For example, click the following link for [my JSFiddle for the complete Tutorial #3 code](https://jsfiddle.net/wraseman/vy3zg6dx/) or [another Parasol app I made](https://jsfiddle.net/wraseman/pzuLw9hn/). 
