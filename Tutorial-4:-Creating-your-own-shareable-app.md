@@ -53,7 +53,7 @@ function visualize(data) {
   var ps = Parasol(data)('.parcoords')  // create Parasol object
             .attachGrid({container: '#grid'})  // attach data table
             .linked()  // link PC plots and data table together
-            .cluster({k: 3, vars: cluster_vars, hidden: false})  // BUG: can't interact with clustering axis
+            .cluster({k: 3, vars: cluster_vars, hidden: false})  
             .reorderable()  // dynamically reorderable axes
 
   ps.charts[0].alpha(0.1)  // adjust the opacity of the first plot
