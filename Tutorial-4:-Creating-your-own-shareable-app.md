@@ -84,7 +84,7 @@ data.then(visualize)  // pass data into visualize() function
 </script>
 ```
 
-If you press the "Run" button in your browser now, things won't look quite right. Why is that? If you look at the top of the HTML code we load in JavaScript and CSS files with the following code. 
+If you press the "Run" button in your browser now, things won't look quite right. Why is that? If you look at the top of the HTML code we load in JavaScript and CSS files with the following code:
 
 ```html
 <!-- Give it some style -->
