@@ -8,7 +8,7 @@ There are some great tools which allow you to run code straight from your browse
 ![Blank JSFiddle](https://github.com/ParasolJS/parasol-es/blob/master/img/jsfiddle-blank.png)
 
 ## Recreating the app from Tutorial #3
-As an example, we are going to reuse the code from Tutorial #3 to create our first fiddle. Copy and paste the following code into the HTML box in the top left box in your fiddle. 
+As an example, we are going to reuse the code from Tutorial #3 to create our first fiddle. Copy and paste the following code into the HTML box in the top left box in your fiddle:
 ```html
 <!-- Add title and metadata -->
 <!doctype html>
