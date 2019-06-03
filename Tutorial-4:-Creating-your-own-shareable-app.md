@@ -3,7 +3,7 @@ Parasol apps were intended to be hosted on web pages (e.g., [https://github.com/
 
 ## JSFiddle
 
-There are a lot of tools for running code straight from your browser (e.g., [repl.it](https://repl.it/)). [JSFiddle](https://jsfiddle.net/) is one of those tools but made specifically for web development. When you open JSFiddle for the first time, your "fiddle" will have four blank panels. One for HTML, JavaScript, and CSS, and the last to show the resulting web application. If you want to save your fiddle, sign in if you have an account or sign up if you are a new user. 
+There are some great tools which allow you to run code straight from your browser (e.g., [repl.it](https://repl.it/)). [JSFiddle](https://jsfiddle.net/) is one of those tools but made specifically for web development. When you open JSFiddle for the first time, your "fiddle" will have four blank panels. One for HTML, JavaScript, and CSS, and the last to show the resulting web application. If you want to save your fiddle, sign in if you have an account or sign up if you are a new user. 
 
 ![Blank JSFiddle](https://github.com/ParasolJS/parasol-es/blob/master/img/jsfiddle-blank.png)
 
