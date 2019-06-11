@@ -1,5 +1,5 @@
 # Sharing your apps
-Parasol apps were intended to be hosted on web pages (e.g., [https://github.com/ParasolJS/parasol](https://github.com/ParasolJS/parasol)) but that's not the only way you can visualize these apps online. In this tutorial, I'll show you how to use an online tool called [JSFiddle](https://jsfiddle.net/) makes developing and sharing apps (relatively) quick and painless.
+Parasol apps were intended to be hosted on web pages (e.g., [https://parasoljs.github.io](https://parasoljs.github.io/)) but that's not the only way you can visualize these apps online. In this tutorial, I'll show you how to use an online tool called [JSFiddle](https://jsfiddle.net/) makes developing and sharing apps (relatively) quick and painless.
 
 ## JSFiddle
 
