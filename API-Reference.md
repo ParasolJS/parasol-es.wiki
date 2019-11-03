@@ -161,7 +161,7 @@ Parasol builds off the work of [Syntagmatic's Parcoords library](https://github.
 -   mark()
 -   render()
 -   reorderable()
--   scale()
+-   scale() - change the axes limits of a parallel coordinates plot
 -   shadows()
 -   smoothness()
 -   unhighlight()
@@ -187,5 +187,6 @@ You can also access each chart of a Parasol object <u>individually</u> using <b>
 ps.charts[0]  // expose the first Parcoords chart within the Parasol object (zero-indexed)
   .reorderable().shadows().render();  // make chart reorderable with shadows
 ps.charts[1]  // expose the second Parcoords chart
-  .color("rgba(128,0,128,0.3)").alpha(0.6).render();  // make plot transparent purple
+  .color("rgba(128,0,128,0.3)").alpha(0.6).render()  // make plot transparent purple
+  .scale('Percent', [0, 100]);  // change axes limits called "Percent" to min = 0 and max = 100
 ```
